@@ -37,7 +37,7 @@
 - [justrach/nanolight](https://github.com/justrach/nanolight/pull/28): Linux: dark on a dark desktop, and a theme.json for the panel's colors, corners and font (merged)
 - [justrach/nanolight](https://github.com/justrach/nanolight/pull/11): The panel takes its new height on Wayland (merged)
 - [omacom/omarchy](https://github.com/omacom/omarchy/pull/16956): Give the emoji picker categories, favorites, recents and skin tones (open)
-- [sanjyay/wiggle](https://github.com/sanjyay/wiggle/pull/8): Fix double cursor on first enlargement and ignore shakes in games (open)
+- [sanjyay/wiggle](https://github.com/sanjyay/wiggle/pull/8): Fix double cursor on first enlargement and ignore shakes in games (merged)
 - [sanjyay/wiggle](https://github.com/sanjyay/wiggle/pull/7): Support touchpads and fix the cursor restore gap (merged)
 
 **Stack**
