@@ -30,7 +30,7 @@
 - [omarchy-rog-deck](https://github.com/T3lluz/omarchy-rog-deck): Omarchy bar widget and control panel for ASUS ROG laptops: animated power modes, temps and fans, keyboard lighting with auto-off, AniMe Matrix, FN-lock, battery limit, GPU mode.
 - [omarchy-sonus](https://github.com/T3lluz/omarchy-sonus): PipeWire mixer for the Omarchy bar: Game, Chat, Media and Aux channels you drag apps between, and a 10-band EQ per output device.
 - [omarchy-batteries](https://github.com/T3lluz/omarchy-batteries): Every battery in the Omarchy bar: the laptop (rate, time left, health, history), AirPods bud by bud, mouse, keyboard, headset, controller, phone. Pick what the bar shows.
-- [omarchy-server-dashboard](https://github.com/T3lluz/omarchy-server-dashboard): A server in the Omarchy bar over SSH on Tailscale: live stats, Docker containers, failed services, alerts and actions. Nothing installed on the server.
+- [ChroMods](https://github.com/T3lluz/ChroMods): Chromium css theming for requested sites
 
 **Pull requests elsewhere**
 
