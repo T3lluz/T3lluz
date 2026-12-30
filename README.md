@@ -30,7 +30,7 @@
 - [omarchy-rog-deck](https://github.com/T3lluz/omarchy-rog-deck): Omarchy bar widget and control panel for ASUS ROG laptops: animated power modes, temps and fans, keyboard lighting with auto-off, AniMe Matrix, FN-lock, battery limit, GPU mode.
 - [ChroMods](https://github.com/T3lluz/ChroMods): Chromium css theming for requested sites
 - [Weave](https://github.com/T3lluz/Weave): Your computer, run from your Android phone: its screen, a trackpad, your phone's keyboard, shortcuts Claude makes from a few words, sound and the clipboard. For Windows and Linux (Hyprland).
-- [omarchy-sonus](https://github.com/T3lluz/omarchy-sonus): PipeWire mixer for the Omarchy bar: Game, Chat, Media and Aux channels you drag apps between, and a 10-band EQ per output device.
+- [Cinema-Info](https://github.com/T3lluz/Cinema-Info): Live cinema schedule with seats, times and posters for Buen Kino
 
 **Pull requests elsewhere**
 
