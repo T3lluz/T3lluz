@@ -43,7 +43,7 @@
 **Stack**
 
 - Languages, last 90 days: JavaScript, Python, QML, Kotlin, CSS, C#
-- Build: Qt Quick, Quickshell, Android, Jetpack Compose, Node.js, Supabase, Postgres, WebExtensions, Playwright, .NET, WinUI 3
+- Build: Qt Quick, Quickshell, Android, Jetpack Compose, Node.js, WebExtensions, Supabase, Postgres, Playwright, .NET, WinUI 3
 - System: Linux, Arch, Hyprland, Omarchy, Tailscale, PipeWire, Docker
 - Tools: Git, GitHub Actions, Gradle, Cursor, Claude Code, Hermes Agent, T3 Code
 
